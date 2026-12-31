@@ -1,0 +1,30 @@
+{"question": "How do I make a command-line backup that can be restored with psql?", "doc": "postgresql/backup-dump.html", "answer": "Text files created by pg_dump are intended to be read by the psql program"}
+{"question": "What do the percent placeholders in the WAL archiving command mean?", "doc": "postgresql/continuous-archiving.html", "answer": "%p is replaced by the path name of the file to archive"}
+{"question": "Which JSON type throws away repeated keys and whitespace?", "doc": "postgresql/datatype-json.html", "answer": "jsonb does not preserve white space"}
+{"question": "Does a computed column that is not stored take up disk space?", "doc": "postgresql/ddl-generated-columns.html", "answer": "A virtual generated column occupies no storage"}
+{"question": "What lock is taken on the parent table when I attach an existing table as a partition?", "doc": "postgresql/ddl-partitioning.html", "answer": "requires only a SHARE UPDATE EXCLUSIVE lock on the partitioned table"}
+{"question": "I enabled row level security but wrote no policy. What can users see?", "doc": "postgresql/ddl-rowsecurity.html", "answer": "a default-deny policy is used"}
+{"question": "Which users are never restricted by row policies?", "doc": "postgresql/ddl-rowsecurity.html", "answer": "roles with the BYPASSRLS attribute always bypass"}
+{"question": "What is the weakest row lock, the one that only stops key changes and deletes?", "doc": "postgresql/explicit-locking.html", "answer": "A key-shared lock blocks other transactions from performing DELETE"}
+{"question": "How can I add extra columns to an index so a query never touches the table?", "doc": "postgresql/indexes-index-only-scans.html", "answer": "adding an INCLUDE clause"}
+{"question": "Can a two-column index help when I filter only on the second column?", "doc": "postgresql/indexes-multicolumn.html", "answer": "might be able to apply the skip scan optimization"}
+{"question": "Why would I index only some of the rows in a table?", "doc": "postgresql/indexes-partial.html", "answer": "avoid indexing common values"}
+{"question": "Which index type suits huge tables whose values follow the physical row order?", "doc": "postgresql/indexes-types.html", "answer": "store summaries about the values stored in consecutive physical block ranges"}
+{"question": "Which index type can only answer equals conditions?", "doc": "postgresql/indexes-types.html", "answer": "can only handle simple equality comparisons"}
+{"question": "My table has no primary key. How can its updates still be replicated logically?", "doc": "postgresql/logical-replication-publication.html", "answer": "it can be set to replica identity FULL"}
+{"question": "Do readers and writers block each other?", "doc": "postgresql/mvcc-intro.html", "answer": "reading never blocks writing"}
+{"question": "How do I find words that are spelled almost the same?", "doc": "postgresql/pgtrgm.html", "answer": "group of three consecutive characters"}
+{"question": "Row estimates are wrong because two columns are correlated. What can I do?", "doc": "postgresql/planner-stats.html", "answer": "The simplest kind of extended statistics tracks functional dependencies"}
+{"question": "What is the fastest way to load a lot of rows?", "doc": "postgresql/populate.html", "answer": "COPY is almost always faster than using INSERT"}
+{"question": "Which memory setting should I raise during a bulk load?", "doc": "postgresql/populate.html", "answer": "Temporarily increasing the maintenance_work_mem"}
+{"question": "How is a recursive query evaluated step by step?", "doc": "postgresql/queries-with.html", "answer": "So long as the working table is not empty, repeat these steps"}
+{"question": "What happens if a table is not vacuumed for billions of transactions?", "doc": "postgresql/routine-vacuuming.html", "answer": "transaction ID wraparound"}
+{"question": "How can I keep importing a file when some lines are malformed?", "doc": "postgresql/sql-copy.html", "answer": "ON_ERROR clause can be used"}
+{"question": "In an upsert statement, how do I ignore some of the incoming rows?", "doc": "postgresql/sql-merge.html", "answer": "When DO NOTHING is specified, the source row is skipped"}
+{"question": "How big must a row be before large values are moved out of the main table?", "doc": "postgresql/storage-toast.html", "answer": "wider than TOAST_TUPLE_THRESHOLD bytes"}
+{"question": "Which index should I choose for full text search?", "doc": "postgresql/textsearch-indexes.html", "answer": "GIN indexes are the preferred text search index type"}
+{"question": "Must my application retry when I use the strictest isolation level?", "doc": "postgresql/transaction-iso.html", "answer": "applications using this level must be prepared to retry transactions due to serialization failures"}
+{"question": "How do window calculations differ from GROUP BY?", "doc": "postgresql/tutorial-window.html", "answer": "do not cause rows to become grouped into a single output row"}
+{"question": "How do I see real run times next to the planner's estimates?", "doc": "postgresql/using-explain.html", "answer": "actually executes the query"}
+{"question": "How often does the server flush all dirty pages to disk?", "doc": "postgresql/wal-configuration.html", "answer": "A checkpoint is begun every checkpoint_timeout seconds"}
+{"question": "How does logging changes first reduce disk writes?", "doc": "postgresql/wal-intro.html", "answer": "significantly reduced number of disk writes"}
