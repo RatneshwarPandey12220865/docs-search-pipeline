@@ -111,5 +111,6 @@ Measured on a Windows laptop (8 threads, 14 GB RAM, no GPU).
 - Scanned PDFs have no text to extract, so they need OCR first.
 - Changing to a model with a different vector size means recreating the `chunks` table.
 - I wrote the test questions myself. Questions from real users would be a better test.
+- The Docker Compose file has not been run yet. CI uses the same Postgres image, started by GitHub Actions.
 
 The sample pages in `corpus/postgresql` are from the [PostgreSQL 18 documentation](https://www.postgresql.org/docs/18/), © The PostgreSQL Global Development Group, used under the [PostgreSQL License](https://www.postgresql.org/about/licence/). The full notice is in [corpus/COPYRIGHT](corpus/COPYRIGHT).
